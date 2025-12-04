@@ -1,0 +1,20 @@
+{
+    "model_name": "Naive Bayes",
+    "training_date": "2025-12-03 20:21:42",
+    "training_samples": 14904,
+    "testing_samples": 3727,
+    "features_used": 1510,
+    "metrics": {
+        "Model": "Naive Bayes",
+        "Accuracy": 0.9229943654413738,
+        "Precision": 0.9260333575054387,
+        "Recall": 0.8734610123119015,
+        "F1-Score": 0.8989792326645547,
+        "ROC-AUC": 0.9808794085938702,
+        "Training Time (s)": 0.120143,
+        "True Positives": 1277,
+        "True Negatives": 2163,
+        "False Positives": 102,
+        "False Negatives": 185
+    }
+}

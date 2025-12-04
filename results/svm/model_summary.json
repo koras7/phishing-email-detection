@@ -1,0 +1,20 @@
+{
+    "model_name": "Support Vector Machine",
+    "training_date": "2025-12-03 20:21:41",
+    "training_samples": 14904,
+    "testing_samples": 3727,
+    "features_used": 1510,
+    "metrics": {
+        "Model": "Support Vector Machine",
+        "Accuracy": 0.6082640193184867,
+        "Precision": 1.0,
+        "Recall": 0.0013679890560875513,
+        "F1-Score": 0.00273224043715847,
+        "ROC-AUC": 0.7449539926859393,
+        "Training Time (s)": 625.112884,
+        "True Positives": 2,
+        "True Negatives": 2265,
+        "False Positives": 0,
+        "False Negatives": 1460
+    }
+}

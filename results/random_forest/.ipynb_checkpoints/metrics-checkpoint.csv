@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Training Time (s),True Positives,True Negatives,False Positives,False Negatives
+Random Forest,0.9664609605580896,0.9424222369291859,0.9740082079343365,0.9579549276824756,0.9947780868084182,5.96822,1424,2178,87,38

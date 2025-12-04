@@ -1,0 +1,20 @@
+{
+    "model_name": "Neural Network",
+    "training_date": "2025-12-03 20:22:49",
+    "training_samples": 14904,
+    "testing_samples": 3727,
+    "features_used": 1510,
+    "metrics": {
+        "Model": "Neural Network",
+        "Accuracy": 0.9549235309900724,
+        "Precision": 0.9290450928381963,
+        "Recall": 0.9582763337893296,
+        "F1-Score": 0.9434343434343434,
+        "ROC-AUC": 0.9907275708681748,
+        "Training Time (s)": 65.133209,
+        "True Positives": 1401,
+        "True Negatives": 2158,
+        "False Positives": 107,
+        "False Negatives": 61
+    }
+}

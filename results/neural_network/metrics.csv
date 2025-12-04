@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Training Time (s),True Positives,True Negatives,False Positives,False Negatives
+Neural Network,0.9549235309900724,0.9290450928381963,0.9582763337893296,0.9434343434343434,0.9907275708681748,65.133209,1401,2158,107,61

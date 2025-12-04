@@ -1,0 +1,20 @@
+{
+    "model_name": "Logistic Regression",
+    "training_date": "2025-12-03 20:11:09",
+    "training_samples": 14904,
+    "testing_samples": 3727,
+    "features_used": 1510,
+    "metrics": {
+        "Model": "Logistic Regression",
+        "Accuracy": 0.9428494767909847,
+        "Precision": 0.921105866486851,
+        "Recall": 0.9343365253077975,
+        "F1-Score": 0.9276740237691001,
+        "ROC-AUC": 0.9863699368550747,
+        "Training Time (s)": 14.768303,
+        "True Positives": 1366,
+        "True Negatives": 2148,
+        "False Positives": 117,
+        "False Negatives": 96
+    }
+}

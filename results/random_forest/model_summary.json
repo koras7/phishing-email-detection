@@ -1,0 +1,20 @@
+{
+    "model_name": "Random Forest",
+    "training_date": "2025-12-03 20:11:15",
+    "training_samples": 14904,
+    "testing_samples": 3727,
+    "features_used": 1510,
+    "metrics": {
+        "Model": "Random Forest",
+        "Accuracy": 0.9664609605580896,
+        "Precision": 0.9424222369291859,
+        "Recall": 0.9740082079343365,
+        "F1-Score": 0.9579549276824756,
+        "ROC-AUC": 0.9947780868084182,
+        "Training Time (s)": 5.96822,
+        "True Positives": 1424,
+        "True Negatives": 2178,
+        "False Positives": 87,
+        "False Negatives": 38
+    }
+}

@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Training Time (s),True Positives,True Negatives,False Positives,False Negatives
+Naive Bayes,0.9229943654413738,0.9260333575054387,0.8734610123119015,0.8989792326645547,0.9808794085938702,0.120143,1277,2163,102,185

@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Training Time (s),True Positives,True Negatives,False Positives,False Negatives
+Support Vector Machine,0.6082640193184867,1.0,0.0013679890560875513,0.00273224043715847,0.7449539926859393,625.112884,2,2265,0,1460
