@@ -1,8 +1,6 @@
 # Phishing Email Detection Using Machine Learning
 
-CS 4416/5516 Project - Fall 2025
-
-**Authors:** Deepan pun, Koras Koirala
+**Authors:** Koras Koirala
 
 ## Models Implemented
 - Logistic Regression
